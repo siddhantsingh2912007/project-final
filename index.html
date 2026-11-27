@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinema Seat Booking | FoCP</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><nav><div class="brand">🎬 CineBook</div><span class="tag">FoCP · CSE-1003</span></nav>
+<div class="intro"><p class="eyebrow">YOUR NEXT MOVIE NIGHT</p><h1>Book your seat.<br><span>Enjoy the show.</span></h1><p>Choose a movie, pick your seats, and see your booking total instantly.</p></div></header>
+<main>
+<section class="identity card"><h2>Student Project</h2><div class="student"><div><small>Name</small><strong>YOUR NAME HERE</strong></div><div><small>Scholar Number</small><strong>YOUR SCHOLAR NUMBER</strong></div><div><small>Course</small><strong>FoCP (CSE-1003)</strong></div></div><p class="hint">Edit your name and scholar number in <code>index.html</code> before publishing.</p></section>
+<section class="booking card"><div class="heading"><div><p class="eyebrow">NOW SHOWING</p><h2>Select your movie</h2></div></div>
+<div class="movies" id="movies"></div>
+<div class="seat-section"><div class="seat-title"><div><p class="eyebrow">YOUR SEATS</p><h2>Select seats</h2></div><span id="seatCount">0 seats selected</span></div>
+<div class="screen">SCREEN</div><div class="seat-grid" id="seats"></div>
+<div class="legend"><span><i class="available"></i>Available</span><span><i class="selected"></i>Selected</span><span><i class="booked"></i>Booked</span></div>
+</div>
+<div class="checkout"><div><small>Selected seats</small><strong id="selectedSeats">—</strong></div><div><small>Total</small><strong id="total">₹0</strong></div><button id="bookBtn" disabled>Confirm booking</button></div>
+<div id="message" role="status" class="message"></div>
+</section><footer>Made for FoCP (CSE-1003) · Movie Ticket Booking System</footer></main><script src="script.js"></script></body></html>
